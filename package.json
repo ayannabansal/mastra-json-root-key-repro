@@ -1,0 +1,11 @@
+{
+  "name": "mastra-json-root-key-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@mastra/rag": "2.8.3"
+  }
+}
